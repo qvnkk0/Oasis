@@ -1,0 +1,117 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OASIS</title>
+
+  <!-- Google Font (classic rock-ish) -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&family=Montserrat:ital,wght@0,400;0,700;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>OASIS</h1>
+        <p class="tag">Made of rock n roll & attitude</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <!-- replace hero.jpg with your own image in assets/ -->
+    <img src="///storage/emulated/0/picture/hero.jpg" alt="Oasis crowd / stage" class="hero-img" />
+    <div class="hero-overlay">
+      <h2>Stand Tall. Sing Louder.</h2>
+      <p class="lead">Great songs, bigger attitude. Discover the records, the shows, the moments.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="music" class="section music">
+      <h3 class="section-title">Top Albums</h3>
+      <div class="albums-grid">
+        <!-- Album card -->
+        <article class="album-card">
+          <img src="///storage/emulated/0/picture/definitive.jpg" alt="Definitely Maybe" />
+          <div class="album-info">
+            <h4>Definitely Maybe</h4>
+            <p class="meta">1994 • Debut</p>
+            <div class="album-actions">
+              <a class="small-btn">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card">
+          <img src="///storage/emulated/0/picture/whats-the-story.jpg" alt="What's the Story" />
+          <div class="album-info">
+            <h4>What's the Story, Morning Glory?</h4>
+            <p class="meta">1995 • Classic</p>
+            <div class="album-actions">
+              <a class="small-btn">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- duplicate cards as needed -->
+      </div>
+    </section>
+
+    <section id="tour" class="section tour">
+      <h3 class="section-title">Upcoming Shows</h3>
+      <ul class="tour-list">
+        <li>
+          <strong>London — O2 Arena</strong>
+          <span class="tour-date">Sep 12, 2025</span>
+          <a class="small-link" href="#">Tickets</a>
+        </li>
+        <li>
+          <strong>Manchester — Heaton Park</strong>
+          <span class="tour-date">Oct 4, 2025</span>
+          <a class="small-link" href="#">Tickets</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="media" class="section media">
+      <h3 class="section-title">Media</h3>
+      <div class="media-grid">
+        <div class="media-card">
+          <img src="///storage/emulated/0/picture/live1.jpg" alt="Live" />
+          <p>Live at Knebworth</p>
+        </div>
+        <div class="media-card">
+          <img src="///storage/emulated/0/picture/press.jpg" alt="Press" />
+          <p>Interviews & press photos</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h3 class="section-title">Contact</h3>
+      <form class="contact-form" action="#" onsubmit="return false;">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" rows="4" placeholder="Message..."></textarea>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> OASIS — Biblical.</p>
+      <div class="socials">
+        <a href="#">FB</a><a href="#">IG</a><a href="#">YT</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small nicety: current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
